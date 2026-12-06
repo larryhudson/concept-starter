@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "concepts": {
+    "Document": "05882f1201b98bc5",
+    "Review": "b9b4f445722aaa26",
+    "Suggestion": "6efd6d736e43cb0e",
+    "Publication": "39facda8aa9f472c",
+    "Revision": "3ffddd54d48c73b4",
+    "Notification": "e8db5922731f14b9"
+  }
+}
